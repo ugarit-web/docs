@@ -42,14 +42,10 @@ Instead of static pixel sizes, all typography roles use CSS `clamp(...)` to scal
 - **Body & Content:** `body-xl`, `body-lg`, `body-md`, `body-sm`.
 - **UI Elements:** `label-lg`, `label-md`, `label-sm`, `caption-lg`, `caption-sm`, `overline`.
 
-### Fluid Radius Scale
-- `sharp` (0)
-- `hairline`
-- `subtle`
-- `soft` (Standard control radius default: `--radius: var(--radius-soft);`)
-- `rounded`
-- `pill`
-- `circle`
+### Radius Scale
+One authored length, `--radius`, generates every degree (`hairline` → `feature`) by a fixed ratio, then a single fluid factor scales the whole family from phone to desktop. The lab default is `0`, so every degree is square. `pill` and `circle` stay shapes and do not follow the seed.
+
+Tailwind utilities read the same steps: `rounded-xs` … `rounded-4xl` map onto `hairline` … `feature`, and `rounded-md` is the seed.
 
 ### Color Palettes
 10 curated palettes with 11 steps each (50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950):
