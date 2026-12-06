@@ -1,7 +1,7 @@
 # Ugarit Web Ecosystem — Delivery Progress Tracker
 
 > **Governance Profile:** `strict`  
-> **Last Updated:** 2026-12-04
+> **Last Updated:** 2026-12-06
 
 ---
 
@@ -16,9 +16,10 @@
 - [x] Localized welcome UI to 100% Arabic with SVG icons and dynamic `Application::VERSION` (`ugarit/framework:v1.04.03`, `ugarit/ugarit:v1.02.07`)
 - [x] Initialized hierarchical `strict` AI Governance at `j:\ugarit` and `j:\ugarit\ugarit-web`
 - [x] **US-001:** Decomposed root `database/` into `artifacts/users`, `artifacts/cache`, and `artifacts/queues`; upgraded `SeedCommand` for automatic topological artifact seeding; relocated SQLite to `storage/database/database.sqlite`
+- [x] **Git & Monorepo Engine (`ugarit/framework` `v1.05.00`):** Implemented `GitCredentialStore`, `GitHubOrganizationClient`, `ArtifactSubtreeManager`, Scribe CLI commands (`git:auth`, `git:init`, `artifact:publish`, `artifact:pull`, `artifact:status`), and unified `vendor/` + `artifacts/` discovery
+- [x] **US-002:** Published all 6 core Backend Artifacts (`ugarit-artifacts/{cache, i18n, l10n, geography, queues, users}`) via `php scribe artifact:publish --all --packagist` (`ugarit/ugarit:v1.03.00`)
 
 ## Active & Upcoming Stories
 
-- [ ] **US-002 (Next):** Publish standalone Backend Artifacts (`ugarit-artifacts/{i18n, l10n, geography, users, cache, queues}`)
-- [ ] **US-003:** Assemble composable `vue-starter-kit` (`apps/{web, panel, auth}`, all branches)
+- [ ] **US-003 (Next):** Assemble composable `vue-starter-kit` (`apps/{web, panel, auth}`, all branches)
 - [ ] **US-004:** Assemble composable `react-starter-kit` reusing identical backend artifacts
