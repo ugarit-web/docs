@@ -24,4 +24,4 @@
 
 ## Active & Upcoming Stories
 
-- [ ] **US-003/004 (Branches):** Align `teams`, `workos`, and `workos-teams` branches + `lab/vue`, then verify live runtime and release upon explicit approval
+- [ ] **US-003/004 (Branches):** Align `teams` branch + `lab/vue`, then verify live runtime and release upon explicit approval

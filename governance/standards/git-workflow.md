@@ -15,8 +15,6 @@
 Every update to `vue-starter-kit`, `react-starter-kit`, `svelte-starter-kit`, or `livewire-starter-kit` MUST be synchronized across:
 - `main`
 - `teams`
-- `workos`
-- `workos-teams`
 - `components` (Livewire only)
 
 ## 3. Skeleton Lockfile Law

@@ -22,5 +22,5 @@
 | :--- | :--- | :--- | :--- |
 | **Phase 1** | Base Web Skeleton (No Starter Kit) | `ugarit/ugarit` (`apps/web` + ADA artifacts + zero root `database/` + pure Arabic welcome UI + zero emojis) | In Progress (`US-001`) |
 | **Phase 2** | Independent Artifacts (Backend ≠ Frontend) | Standalone `ugarit-artifacts/{i18n, l10n, geography, users, cache, queues}` packages on GitHub & Packagist | Planned (`US-002`) |
-| **Phase 3** | Vue Starter Kit (Composable Assembly) | `ugarit-web/vue-starter-kit` assembling backend artifacts + Vue frontend layers + `apps/{web, panel, auth}` across `main`, `teams`, `workos`, `workos-teams` | Planned (`US-003`) |
+| **Phase 3** | Vue Starter Kit (Composable Assembly) | `ugarit-web/vue-starter-kit` assembling backend artifacts + Vue frontend layers + `apps/{web, panel, auth}` across `main` and `teams` | In Progress (`US-003`) |
 | **Phase 4** | React Starter Kit (& Svelte/Livewire) | `ugarit-web/react-starter-kit` reusing identical backend artifacts with React UI layer | Planned (`US-004`) |

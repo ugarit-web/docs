@@ -45,7 +45,7 @@
 | ID | Scenario | Given | When | Then |
 | :--- | :--- | :--- | :--- | :--- |
 | AC-3.1 | Multi-surface layout | Fresh `vue-starter-kit` project | Inspecting `apps/` and `resources/js/apps/` | Surfaces `web`, `panel`, and `auth` exist cleanly with zero root `app/` |
-| AC-3.2 | Multi-branch sync | Updating `vue-starter-kit` | Checking branches | `main`, `teams`, `workos`, and `workos-teams` are synchronized and clean |
+| AC-3.2 | Multi-branch sync | Updating `vue-starter-kit` | Checking branches | `main` and `teams` are synchronized and clean |
 | AC-3.3 | Clean build & tests | Fresh `vue-starter-kit` project | Running `npm run build` and `php scribe test` | Both pass with zero errors and zero `[PLUGIN_TIMINGS]` warnings |
 
 ---
@@ -59,4 +59,4 @@
 | ID | Scenario | Given | When | Then |
 | :--- | :--- | :--- | :--- | :--- |
 | AC-4.1 | Backend reuse | Fresh `react-starter-kit` project | Auditing `composer.json` and `artifacts/` | Reuses identical `ugarit-artifacts/*` backend contracts and endpoints as Vue |
-| AC-4.2 | Clean build & tests | Fresh `react-starter-kit` project | Running `npm run build` and `php scribe test` | Both pass with zero errors across `main`, `teams`, `workos`, `workos-teams` |
+| AC-4.2 | Clean build & tests | Fresh `react-starter-kit` project | Running `npm run build` and `php scribe test` | Both pass with zero errors across `main` and `teams` |
