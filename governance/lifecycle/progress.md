@@ -19,7 +19,9 @@
 - [x] **Git & Monorepo Engine (`ugarit/framework` `v1.05.00`):** Implemented `GitCredentialStore`, `GitHubOrganizationClient`, `ArtifactSubtreeManager`, Scribe CLI commands (`git:auth`, `git:init`, `artifact:publish`, `artifact:pull`, `artifact:status`), and unified `vendor/` + `artifacts/` discovery
 - [x] **US-002:** Published all 6 core Backend Artifacts (`ugarit-artifacts/{cache, i18n, l10n, geography, queues, users}`) via `php scribe artifact:publish --all --packagist` (`ugarit/ugarit:v1.03.00`)
 
+- [x] **US-003 (Main):** Upgraded `vue-starter-kit` (`main`) to pure ADA (`apps/{web, panel, auth}`, 7 local monorepo artifacts, 16 migrations, zero `app/`/`database/`, `storage/database/database.sqlite`, `php -l` 0 errors)
+- [x] **US-004 (Main):** Replicated identical backend and 7 monorepo artifacts onto `react-starter-kit` (`main`) — 100% data & schema parity achieved between Vue and React starter kits
+
 ## Active & Upcoming Stories
 
-- [ ] **US-003 (Next):** Assemble composable `vue-starter-kit` (`apps/{web, panel, auth}`, all branches)
-- [ ] **US-004:** Assemble composable `react-starter-kit` reusing identical backend artifacts
+- [ ] **US-003/004 (Branches):** Align `teams`, `workos`, and `workos-teams` branches + `lab/vue`, then verify live runtime and release upon explicit approval
